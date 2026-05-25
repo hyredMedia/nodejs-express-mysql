@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in member (email blocked)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/common.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #1c1c1c;
+            color: white;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .background-image {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 50%;
+            background: linear-gradient(135deg, #3a3a3a, #1c1c1c);
+            opacity: 0.4;
+            z-index: 0;
+            background-image: radial-gradient(circle at 30% 50%, rgba(220, 180, 140, 0.2) 0%, transparent 60%);
+        }
+
+        .auth-container {
+            position: relative;
+            z-index: 1;
+            max-width: 448px;
+            margin: 0 auto;
+            padding: 60px 32px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .auth-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 22px;
+            letter-spacing: -0.5px;
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .auth-logo .green-dot {
+            color: #9fe870;
+        }
+
+        .auth-logo-icon {
+            display: inline-block;
+            width: 18px;
+            height: 20px;
+            margin-right: 4px;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 20'><rect x='1' y='6' width='2' height='10' fill='%239fe870'/><rect x='5' y='3' width='2' height='14' fill='%239fe870'/><rect x='9' y='6' width='2' height='10' fill='%239fe870'/></svg>");
+            background-size: contain;
+            background-repeat: no-repeat;
+            vertical-align: middle;
+        }
+
+        .auth-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-style: italic;
+            font-size: 40px;
+            color: white;
+            margin: 0;
+            text-align: center;
+            letter-spacing: -0.5px;
+        }
+
+        .auth-subtitle {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 18px;
+            color: white;
+            text-align: center;
+            margin: 0;
+            margin-top: 8px;
+            font-weight: 500;
+        }
+
+        .auth-form {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .auth-input {
+            width: 100%;
+            background-color: #2b2b2b;
+            border: none;
+            border-radius: 6px;
+            padding: 18px 20px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            color: white;
+            outline: none;
+        }
+
+        .auth-input::placeholder {
+            color: #888;
+        }
+
+        .auth-input-disabled {
+            background-color: #2b2b2b;
+            color: #888;
+        }
+
+        .auth-input-group {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .auth-input-group .toggle-password {
+            position: absolute;
+            right: 16px;
+            cursor: pointer;
+            color: #888;
+            background: none;
+            border: none;
+            padding: 0;
+        }
+
+        .auth-input-group .toggle-password .eye-icon {
+            width: 18px;
+            height: 18px;
+            display: inline-block;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M2 12 C2 12 6 5 12 5 C18 5 22 12 22 12 C22 12 18 19 12 19 C6 19 2 12 2 12 Z' stroke='%23888' stroke-width='1.5' fill='none'/><circle cx='12' cy='12' r='3' stroke='%23888' stroke-width='1.5' fill='none'/></svg>");
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        .auth-label-small {
+            font-size: 14px;
+            color: white;
+            margin-top: 4px;
+            font-weight: 500;
+        }
+
+        .phone-input-group {
+            display: flex;
+            align-items: center;
+            background-color: #2b2b2b;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .phone-country-select {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 18px 14px;
+            border-right: 1px solid #3a3a3a;
+            background: transparent;
+            border: none;
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+        }
+
+        .flag-dk {
+            display: inline-block;
+            width: 22px;
+            height: 16px;
+            background: linear-gradient(to bottom, #c8102e 0%, #c8102e 100%);
+            position: relative;
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        .flag-dk::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 6px;
+            width: 2px;
+            background: white;
+        }
+
+        .flag-dk::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 6.5px;
+            height: 2px;
+            background: white;
+        }
+
+        .chevron-down-small {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><path d='M2 4 L5 7 L8 4' stroke='white' stroke-width='1.5' fill='none' stroke-linecap='round'/></svg>");
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        .phone-input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            padding: 18px 16px;
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .phone-input::placeholder {
+            color: #888;
+        }
+
+        .terms-check {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            font-size: 14px;
+            font-weight: 400;
+        }
+
+        .terms-check input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: #9fe870;
+            cursor: pointer;
+            border: 1px solid #9fe870;
+            background-color: transparent;
+        }
+
+        .custom-checkbox {
+            width: 18px;
+            height: 18px;
+            border: 1px solid #9fe870;
+            border-radius: 3px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(159, 232, 112, 0.2);
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .custom-checkbox.checked::after {
+            content: "";
+            display: block;
+            width: 12px;
+            height: 12px;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><path d='M2 6 L5 9 L10 3' stroke='%239fe870' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        .terms-check a {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .terms-check a:hover {
+            color: #9fe870;
+        }
+
+        .btn-sign-up {
+            background: linear-gradient(135deg, #3a8a3a 0%, #9fe870 100%);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            padding: 18px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-style: italic;
+            font-size: 20px;
+            cursor: pointer;
+            margin-top: 8px;
+            transition: opacity 0.2s;
+        }
+
+        .btn-sign-up:hover {
+            opacity: 0.92;
+        }
+
+        .auth-footer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .auth-footer-text {
+            color: #888;
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .btn-login-link {
+            background: transparent;
+            border: 1px solid #555;
+            border-radius: 6px;
+            padding: 8px 16px;
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="background-image"></div>
+
+<div class="auth-container">
+    <div class="auth-logo">
+        <span class="auth-logo-icon"></span>
+        <span>HYRED<span class="green-dot">.</span></span>
+    </div>
+
+    <div style="text-align: center;">
+        <h1 class="auth-title">CREATE PASSWORD</h1>
+        <p class="auth-subtitle">Fill in your details join your team</p>
+    </div>
+
+    <form class="auth-form" onsubmit="return false;">
+        <input type="text" class="auth-input" value="Jean Carpernick" placeholder="Full name">
+
+        <input type="email" class="auth-input auth-input-disabled" value="serhiobaldwin@gmail.com" placeholder="Email" disabled>
+
+        <div class="auth-input-group">
+            <input type="password" class="auth-input" value="•••••" placeholder="Password">
+            <button class="toggle-password" type="button">
+                <span class="eye-icon"></span>
+            </button>
+        </div>
+
+        <div>
+            <p class="auth-label-small" style="margin-bottom: 8px;">Enter your mobile number</p>
+            <div class="phone-input-group">
+                <button class="phone-country-select" type="button">
+                    <span class="flag-dk"></span>
+                    <span class="chevron-down-small"></span>
+                    <span>+45</span>
+                </button>
+                <input type="tel" class="phone-input" placeholder="50 421 1188">
+            </div>
+        </div>
+
+        <div class="terms-check">
+            <span class="custom-checkbox checked"></span>
+            <span>I agree to <a href="#">Terms of Service</a>, <a href="#">Privacy Policy</a> <a href="#">Refund Policy</a>.</span>
+        </div>
+
+        <button type="submit" class="btn-sign-up">Sign up</button>
+
+        <div class="auth-footer">
+            <span class="auth-footer-text">Already have an account?</span>
+            <a href="#" class="btn-login-link">LOG IN</a>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

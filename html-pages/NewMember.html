@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Member</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/common.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: rgba(0, 0, 0, 0.5);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .new-member-modal {
+            background-color: white;
+            border-radius: 5px;
+            width: 400px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .new-member-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .new-member-header .placeholder-icon {
+            width: 16px;
+            height: 16px;
+            visibility: hidden;
+        }
+
+        .new-member-header .title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+            color: #1a1a1a;
+            margin: 0;
+            text-align: center;
+        }
+
+        .close-icon {
+            width: 16px;
+            height: 16px;
+            display: inline-block;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3 3 L13 13 M13 3 L3 13' stroke='%231a1a1a' stroke-width='1.5' stroke-linecap='round'/></svg>");
+            background-size: contain;
+            background-repeat: no-repeat;
+            cursor: pointer;
+        }
+
+        .new-member-input {
+            width: 100%;
+            padding: 16px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+            color: #1a1a1a;
+            outline: none;
+        }
+
+        .new-member-input:focus {
+            border-color: #1a1a1a;
+        }
+
+        .new-member-btn {
+            background-color: #1a1a1a;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            padding: 16px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .new-member-btn:hover {
+            opacity: 0.92;
+        }
+    </style>
+</head>
+<body>
+
+<div class="new-member-modal">
+    <div class="new-member-header">
+        <span class="placeholder-icon"></span>
+        <p class="title">New Member On That Ass</p>
+        <span class="close-icon"></span>
+    </div>
+
+    <input type="email" class="new-member-input" value="serhiobaldwin@gmail.com">
+
+    <button class="new-member-btn">Invite</button>
+</div>
+
+</body>
+</html>

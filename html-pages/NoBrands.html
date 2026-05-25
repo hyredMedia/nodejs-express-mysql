@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No Brands</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/common.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f4f4f4;
+            margin: 0;
+        }
+
+        .empty-brands-card {
+            background-color: #2b2d2f;
+            border-radius: 8px;
+            padding: 16px;
+            width: 228px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .empty-brands-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            color: white;
+            font-size: 16px;
+        }
+
+        .icon-plus-white-sm {
+            width: 16px;
+            height: 16px;
+            display: inline-block;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M8 2 L8 14 M2 8 L14 8' stroke='white' stroke-width='1.5' stroke-linecap='round'/></svg>");
+            background-size: contain;
+            background-repeat: no-repeat;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Sidebar -->
+<aside class="client-sidebar">
+    <div class="sidebar-top">
+        <div class="sidebar-logo">
+            <span class="hyred-logo">HYRED<span class="green-dot">.</span></span>
+        </div>
+
+        <div class="sidebar-section">
+            <a href="#" class="sidebar-item" style="padding: 0;">
+                <span class="icon icon-video"></span>
+                <span>New Video</span>
+            </a>
+            <a href="#" class="sidebar-item" style="padding: 0;">
+                <span class="icon icon-ai"></span>
+                <span>AI Scriptwriter</span>
+            </a>
+        </div>
+
+        <div class="sidebar-section" style="gap: 24px;">
+            <div class="sidebar-section-title" style="margin: 0;">Navigatie</div>
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+                <a href="#" class="sidebar-item active">
+                    <span class="icon icon-tasks"></span>
+                    <span>Manage Tasks</span>
+                </a>
+                <a href="#" class="sidebar-item" style="padding: 0;">
+                    <span class="icon icon-dashboard"></span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="sidebar-item" style="padding: 0;">
+                    <span class="icon icon-drafts"></span>
+                    <span>Drafts</span>
+                </a>
+                <a href="#" class="sidebar-item" style="padding: 0;">
+                    <span class="icon icon-invoices"></span>
+                    <span>Invoices</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="sidebar-bottom">
+        <div class="sidebar-card">
+            <div class="sidebar-card-header">
+                <span style="display: flex; align-items: center; gap: 8px;">
+                    <span class="icon icon-chat"></span>
+                    <span>Chat</span>
+                </span>
+            </div>
+        </div>
+
+        <div class="empty-brands-card">
+            <div class="empty-brands-header">
+                <span>Brands</span>
+                <span class="icon-plus-white-sm"></span>
+            </div>
+        </div>
+
+        <div class="user-profile">
+            <div class="user-profile-info">
+                <span class="user-avatar" style="background: linear-gradient(135deg, #8b6c4f, #4a3424);"></span>
+                <span>Bobby Smith</span>
+            </div>
+            <span class="chevron-up"></span>
+        </div>
+    </div>
+</aside>
+
+<main class="main-content"></main>
+
+</body>
+</html>

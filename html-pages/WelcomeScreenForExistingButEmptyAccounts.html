@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Screen - Existing Empty</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/common.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: rgba(0, 0, 0, 0.5);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .welcome-modal {
+            background-color: white;
+            border-radius: 5px;
+            width: 420px;
+            height: 434px;
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            position: relative;
+        }
+
+        .welcome-modal-visual {
+            width: 228px;
+            height: 140px;
+            margin-top: 20px;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .welcome-brands-card {
+            background-color: #2b2d2f;
+            border-radius: 8px;
+            padding: 14px;
+            width: 200px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .welcome-brands-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #fff;
+            font-size: 14px;
+            opacity: 0.7;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            padding-bottom: 6px;
+        }
+
+        .welcome-edit-icon {
+            width: 12px;
+            height: 12px;
+            display: inline-block;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M10 2 L14 6 L6 14 L2 14 L2 10 Z' stroke='white' stroke-width='1.2' fill='none'/></svg>");
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0.7;
+        }
+
+        .welcome-brand-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: white;
+            font-size: 13px;
+        }
+
+        .welcome-brand-radio {
+            width: 14px;
+            height: 14px;
+            border: 1px solid #d7d7d7;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .welcome-brand-radio.selected {
+            background-color: #9fe870;
+            border-color: #9fe870;
+        }
+
+        .welcome-brand-radio.selected::after {
+            content: "";
+            display: block;
+            width: 8px;
+            height: 8px;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path d='M1 4 L3 6 L7 2' stroke='%231a1a1a' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        .welcome-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-style: italic;
+            font-size: 24px;
+            color: black;
+            margin: 0;
+            text-align: center;
+            line-height: normal;
+        }
+
+        .welcome-text {
+            color: #1a1a1a;
+            font-size: 16px;
+            font-weight: 500;
+            text-align: center;
+            margin: 12px 0 0 0;
+            line-height: 1.4;
+            padding: 0 16px;
+        }
+
+        .welcome-btn {
+            background-color: #1a1a1a;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            padding: 16px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+            cursor: pointer;
+            position: absolute;
+            bottom: 32px;
+            left: 32px;
+            right: 32px;
+            width: calc(100% - 64px);
+        }
+
+        .welcome-btn:hover {
+            opacity: 0.92;
+        }
+    </style>
+</head>
+<body>
+
+<div class="welcome-modal">
+    <div class="welcome-modal-visual">
+        <div class="welcome-brands-card">
+            <div class="welcome-brands-header">
+                <span>Brands</span>
+                <span class="welcome-edit-icon"></span>
+            </div>
+            <div class="welcome-brand-row">
+                <span class="welcome-brand-radio"></span>
+                <span>Personal</span>
+            </div>
+            <div class="welcome-brand-row">
+                <span class="welcome-brand-radio selected"></span>
+                <span>New Brand</span>
+            </div>
+        </div>
+    </div>
+
+    <h1 class="welcome-title">WELCOME TO THE TEAM!</h1>
+
+    <p class="welcome-text">Now you can work in two workspaces independently.</p>
+
+    <button class="welcome-btn">Accept and Continue</button>
+</div>
+
+</body>
+</html>

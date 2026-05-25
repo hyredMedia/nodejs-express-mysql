@@ -1,0 +1,584 @@
+/* Common CSS for Hyred Design Pages */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f4f4f4;
+    color: #1a1a1a;
+    min-height: 100vh;
+}
+
+/* === Sidebar === */
+.client-sidebar {
+    background-color: #1a1a1a;
+    width: 260px;
+    min-height: 100vh;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    z-index: 100;
+}
+
+.sidebar-top {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 228px;
+}
+
+.sidebar-logo {
+    display: flex;
+    align-items: flex-end;
+    padding: 16px 8px;
+    gap: 4px;
+}
+
+.sidebar-logo .logo-text {
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: -0.5px;
+}
+
+.sidebar-logo .logo-dot {
+    color: #9fe870;
+}
+
+.sidebar-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 8px;
+}
+
+.sidebar-section-title {
+    color: #6e6e6e;
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 0;
+    margin-bottom: 8px;
+}
+
+.sidebar-item {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 8px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.sidebar-item:hover {
+    background-color: #2b2d2f;
+    color: white;
+    text-decoration: none;
+}
+
+.sidebar-item.active {
+    background-color: #2b2d2f;
+    color: #9fe870;
+}
+
+.sidebar-item .icon {
+    width: 16px;
+    height: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sidebar-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 228px;
+}
+
+.sidebar-card {
+    background-color: #2b2d2f;
+    padding: 16px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sidebar-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    font-size: 16px;
+}
+
+.sidebar-card-divider {
+    height: 1px;
+    background-color: rgba(215, 215, 215, 0.3);
+    width: 100%;
+}
+
+.brand-item {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: white;
+    font-size: 16px;
+}
+
+.brand-checkbox {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #d7d7d7;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    flex-shrink: 0;
+}
+
+.brand-checkbox.checked {
+    background-color: #9fe870;
+    border-color: #9fe870;
+}
+
+.brand-checkbox.checked::after {
+    content: "";
+    display: block;
+    width: 6px;
+    height: 6px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path d='M0.8 4 L3 6 L7.2 1.8' stroke='%231a1a1a' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.brand-name-truncated {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #2b2d2f;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.user-profile-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 16px;
+}
+
+.user-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #9fe870, #5fb73c);
+    flex-shrink: 0;
+}
+
+.chevron-up {
+    width: 14px;
+    height: 14px;
+    display: inline-block;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'><path d='M3 9 L7 5 L11 9' stroke='white' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.chevron-down {
+    width: 14px;
+    height: 14px;
+    display: inline-block;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'><path d='M3 5 L7 9 L11 5' stroke='white' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+/* === Main Content === */
+.main-content {
+    margin-left: 260px;
+    padding: 80px 40px 40px;
+    min-height: 100vh;
+}
+
+.page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* === Tabs === */
+.tabs-container {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.tab-button {
+    background-color: white;
+    height: 52px;
+    padding: 16px 24px;
+    border-radius: 26px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a1a1a;
+    font-weight: 500;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s;
+}
+
+.tab-button:hover {
+    background-color: #f0f0f0;
+}
+
+.tab-button.active {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+/* === Card === */
+.card-panel {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* === Buttons === */
+.btn-primary-dark {
+    background-color: #1a1a1a;
+    color: white;
+    border: none;
+    border-radius: 44px;
+    padding: 16px 32px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+}
+
+.btn-primary-dark:hover {
+    opacity: 0.9;
+    color: white;
+}
+
+.btn-secondary-light {
+    background-color: #edefeb;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 4px;
+    padding: 16px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: opacity 0.2s;
+}
+
+.btn-secondary-light:hover {
+    opacity: 0.85;
+    color: #1a1a1a;
+}
+
+/* === Form Inputs === */
+.form-input {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1a1a1a;
+    background-color: white;
+    outline: none;
+}
+
+.form-input::placeholder {
+    color: rgba(26, 26, 26, 0.5);
+}
+
+.form-input:focus {
+    border-color: #1a1a1a;
+}
+
+.form-label {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a1a;
+    letter-spacing: -0.4px;
+    margin-bottom: 16px;
+}
+
+.form-description {
+    color: #1a1a1a;
+    opacity: 0.5;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* === Common Icons (SVG-based, no images needed) === */
+.icon-svg {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+}
+
+.icon-plus {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M8 2 L8 14 M2 8 L14 8' stroke='%231a1a1a' stroke-width='1.5' stroke-linecap='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.icon-plus-white {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M8 2 L8 14 M2 8 L14 8' stroke='white' stroke-width='1.5' stroke-linecap='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.icon-video {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M2 4 L10 4 A1 1 0 0 1 11 5 L11 11 A1 1 0 0 1 10 12 L2 12 A1 1 0 0 1 1 11 L1 5 A1 1 0 0 1 2 4 Z M11 7 L15 5 L15 11 L11 9 Z' stroke='white' stroke-width='1.2' fill='none'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+}
+
+.icon-ai {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M8 1 L9.5 5.5 L14 7 L9.5 8.5 L8 13 L6.5 8.5 L2 7 L6.5 5.5 Z M13 1 L13.6 2.4 L15 3 L13.6 3.6 L13 5 L12.4 3.6 L11 3 L12.4 2.4 Z' stroke='white' stroke-width='0.8' fill='none' stroke-linejoin='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+}
+
+.icon-tasks {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='2' y='2' width='12' height='12' rx='1' stroke='%239fe870' stroke-width='1.2' fill='none'/><path d='M5 6 L7 8 L11 4' stroke='%239fe870' stroke-width='1.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+}
+
+.icon-tasks-white {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='2' y='2' width='12' height='12' rx='1' stroke='white' stroke-width='1.2' fill='none'/><path d='M5 6 L7 8 L11 4' stroke='white' stroke-width='1.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+}
+
+.icon-dashboard {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M2 7 L8 2 L14 7 L14 14 L10 14 L10 10 L6 10 L6 14 L2 14 Z' stroke='white' stroke-width='1.2' fill='none' stroke-linejoin='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+}
+
+.icon-drafts {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3 2 L10 2 L13 5 L13 14 L3 14 Z M10 2 L10 5 L13 5' stroke='white' stroke-width='1.2' fill='none' stroke-linejoin='round'/><path d='M5 8 L11 8 M5 11 L11 11' stroke='white' stroke-width='1.2' stroke-linecap='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+}
+
+.icon-invoices {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3 2 L11 2 L13 4 L13 14 L3 14 Z' stroke='white' stroke-width='1.2' fill='none' stroke-linejoin='round'/><path d='M5 6 L11 6 M5 9 L11 9 M5 12 L8 12' stroke='white' stroke-width='1.2' stroke-linecap='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+}
+
+.icon-chat {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M2 3 L14 3 A1 1 0 0 1 15 4 L15 11 A1 1 0 0 1 14 12 L8 12 L5 14.5 L5 12 L2 12 A1 1 0 0 1 1 11 L1 4 A1 1 0 0 1 2 3 Z' stroke='white' stroke-width='1.2' fill='none' stroke-linejoin='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+}
+
+.icon-external {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M6 3 L3 3 L3 13 L13 13 L13 10 M9 3 L13 3 L13 7 M13 3 L7 9' stroke='white' stroke-width='1.2' fill='none' stroke-linejoin='round' stroke-linecap='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+}
+
+.icon-edit {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M14 4 L20 10 L9 21 L3 21 L3 15 Z' stroke='%231a1a1a' stroke-width='1.5' fill='none' stroke-linejoin='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.icon-trash {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M3 6 L21 6 M8 6 L8 4 A1 1 0 0 1 9 3 L15 3 A1 1 0 0 1 16 4 L16 6 M5 6 L6 20 A1 1 0 0 0 7 21 L17 21 A1 1 0 0 0 18 20 L19 6 M10 11 L10 17 M14 11 L14 17' stroke='%23e74c3c' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.icon-user-add {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='9' cy='7' r='4' stroke='%231a1a1a' stroke-width='1.5' fill='none'/><path d='M2 21 A7 7 0 0 1 16 21 M18 8 L18 14 M15 11 L21 11' stroke='%231a1a1a' stroke-width='1.5' fill='none' stroke-linecap='round'/></svg>");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+/* === Table === */
+.brands-table {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    width: 100%;
+}
+
+.brands-table-header {
+    background-color: #f5f5f5;
+    padding: 8px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brands-table-row {
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.brands-table-row.bg-light {
+    background-color: #f5f5f5;
+}
+
+.brands-table-row.bg-white {
+    background-color: white;
+}
+
+.brand-col-name {
+    width: 200px;
+    flex-shrink: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1a1a1a;
+}
+
+.brand-col-name.header-style {
+    font-size: 16px;
+    opacity: 0.5;
+}
+
+.brand-col-members {
+    flex: 1;
+    font-size: 16px;
+    font-weight: 500;
+    color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.brand-col-members.header-style {
+    opacity: 0.5;
+}
+
+.brand-col-actions {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* === Section Heading === */
+.section-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a1a;
+    letter-spacing: -0.4px;
+    margin: 0;
+}
+
+.section-subtitle {
+    color: rgba(26, 26, 26, 0.5);
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+/* HYRED logo */
+.hyred-logo {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: -0.5px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.hyred-logo .green-dot {
+    color: #9fe870;
+}

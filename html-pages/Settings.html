@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Team</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/common.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Sidebar -->
+<aside class="client-sidebar">
+    <div class="sidebar-top">
+        <div class="sidebar-logo">
+            <span class="hyred-logo">HYRED<span class="green-dot">.</span></span>
+        </div>
+
+        <div class="sidebar-section">
+            <a href="#" class="sidebar-item" style="padding: 0;">
+                <span class="icon icon-video"></span>
+                <span>New Video</span>
+            </a>
+            <a href="#" class="sidebar-item" style="padding: 0;">
+                <span class="icon icon-ai"></span>
+                <span>AI Scriptwriter</span>
+            </a>
+        </div>
+
+        <div class="sidebar-section" style="gap: 24px;">
+            <div class="sidebar-section-title" style="margin: 0;">Navigatie</div>
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+                <a href="#" class="sidebar-item active">
+                    <span class="icon icon-tasks"></span>
+                    <span>Manage Tasks</span>
+                </a>
+                <a href="#" class="sidebar-item" style="padding: 0;">
+                    <span class="icon icon-dashboard"></span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="sidebar-item" style="padding: 0;">
+                    <span class="icon icon-drafts"></span>
+                    <span>Drafts</span>
+                </a>
+                <a href="#" class="sidebar-item" style="padding: 0;">
+                    <span class="icon icon-invoices"></span>
+                    <span>Invoices</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="sidebar-bottom">
+        <div class="sidebar-card">
+            <div class="sidebar-card-header">
+                <span style="display: flex; align-items: center; gap: 8px;">
+                    <span class="icon icon-chat"></span>
+                    <span>Chat</span>
+                </span>
+            </div>
+        </div>
+
+        <div class="sidebar-card">
+            <div class="sidebar-card-header" style="opacity: 0.5;">
+                <span>Brands</span>
+                <span class="icon icon-external"></span>
+            </div>
+            <div class="sidebar-card-divider"></div>
+            <div class="brand-item">
+                <span class="brand-checkbox"></span>
+                <span>Jackie Stewart's Brand</span>
+            </div>
+            <div class="brand-item">
+                <span class="brand-checkbox checked"></span>
+                <span>On That Ass</span>
+            </div>
+            <div class="brand-item">
+                <span class="brand-checkbox"></span>
+                <span>Energizer</span>
+            </div>
+            <div class="brand-item">
+                <span class="brand-checkbox"></span>
+                <span>Siemens Energy</span>
+            </div>
+        </div>
+
+        <div class="user-profile">
+            <div class="user-profile-info">
+                <span class="user-avatar"></span>
+                <span>Jackie Stewart</span>
+            </div>
+            <span class="chevron-up"></span>
+        </div>
+    </div>
+</aside>
+
+<!-- Main Content -->
+<main class="main-content">
+    <div class="page-container">
+        <div class="tabs-container">
+            <button class="tab-button">Personal &amp; Shipping Info</button>
+            <button class="tab-button">Account</button>
+            <button class="tab-button">Email and notifications</button>
+            <button class="tab-button">Push Notifications</button>
+            <button class="tab-button active">Team</button>
+        </div>
+
+        <div class="card-panel" style="min-height: 887px; justify-content: space-between;">
+            <div style="display: flex; flex-direction: column; gap: 32px;">
+                <!-- Team Name Section -->
+                <div style="display: flex; flex-direction: column; gap: 16px;">
+                    <h2 class="form-label" style="margin: 0;">Team Name</h2>
+                    <div>
+                        <input type="text" class="form-input" style="width: 379px;" value="Jackie Stewart's Team">
+                    </div>
+                </div>
+
+                <!-- My Brands Section -->
+                <div style="display: flex; flex-direction: column; gap: 24px;">
+                    <div style="display: flex; flex-direction: column; gap: 16px;">
+                        <div style="display: flex; flex-direction: column; gap: 8px;">
+                            <h2 class="section-title">My Brands</h2>
+                            <p class="form-description" style="margin: 0;">Create multiple brands to work on separate projects and invite team members into each of them</p>
+                        </div>
+                        <div>
+                            <button class="btn-secondary-light">
+                                <span class="icon-svg icon-plus"></span>
+                                <span>Add a Brand</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Brands Table -->
+                    <div class="brands-table">
+                        <div class="brands-table-header">
+                            <span class="brand-col-name header-style">Brand Name</span>
+                            <span class="brand-col-members header-style" style="flex: 1;">Members</span>
+                            <span class="brand-col-actions" style="visibility: hidden;">
+                                <span class="icon-user-add"></span>
+                                <span class="icon-edit"></span>
+                                <span class="icon-trash"></span>
+                            </span>
+                        </div>
+
+                        <div class="brands-table-row bg-white">
+                            <span class="brand-col-name">Jackie Stewart's Brand</span>
+                            <span class="brand-col-members">–</span>
+                            <span class="brand-col-actions">
+                                <span class="icon-user-add"></span>
+                                <span class="icon-edit"></span>
+                                <span class="icon-trash"></span>
+                            </span>
+                        </div>
+
+                        <div class="brands-table-row bg-light">
+                            <span class="brand-col-name">Boeing</span>
+                            <span class="brand-col-members">wammabee@gmail.com</span>
+                            <span class="brand-col-actions">
+                                <span class="icon-user-add"></span>
+                                <span class="icon-edit"></span>
+                                <span class="icon-trash"></span>
+                            </span>
+                        </div>
+
+                        <div class="brands-table-row bg-white">
+                            <span class="brand-col-name">On That Ass</span>
+                            <span class="brand-col-members">
+                                <span>serhiobaldwin@gmail.com</span>
+                                <span>julianfeelds@gmail.com</span>
+                                <span>alessiostanzzi@hyred.nl (Invited)</span>
+                            </span>
+                            <span class="brand-col-actions">
+                                <span class="icon-user-add"></span>
+                                <span class="icon-edit"></span>
+                                <span class="icon-trash"></span>
+                            </span>
+                        </div>
+
+                        <div class="brands-table-row bg-light">
+                            <span class="brand-col-name">Boeing</span>
+                            <span class="brand-col-members">wammabee@gmail.com</span>
+                            <span class="brand-col-actions">
+                                <span class="icon-user-add"></span>
+                                <span class="icon-edit"></span>
+                                <span class="icon-trash"></span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <button class="btn-primary-dark">Save Changes</button>
+            </div>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>
